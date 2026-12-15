@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" fill="#F6F3F2"/>
+  <ellipse cx="200" cy="264" rx="108" ry="12" fill="#E6DFDC"/>
+  <!-- Hood -->
+  <path d="M164 42 C174 26 226 26 236 42 L228 68 H172 Z" fill="#EDE7E1" stroke="#5A4F48" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M178 46 C188 38 212 38 222 46" stroke="#CFC5BC" stroke-width="2" stroke-linecap="round"/>
+  <!-- Sleeves -->
+  <path d="M132 70 L78 186 L108 198 L142 126" fill="#F2ECE6" stroke="#5A4F48" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M268 70 L322 186 L292 198 L258 126" fill="#F2ECE6" stroke="#5A4F48" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Cuffs -->
+  <path d="M78 186 L108 198 L103 210 L73 198 Z" fill="#E3DAD2" stroke="#5A4F48" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M322 186 L292 198 L297 210 L327 198 Z" fill="#E3DAD2" stroke="#5A4F48" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Main Body -->
+  <path d="M132 70 L172 62 H228 L268 70 L262 238 H138 Z" fill="#F7F2EC" stroke="#5A4F48" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Center Zip -->
+  <line x1="200" y1="64" x2="200" y2="238" stroke="#7A1226" stroke-width="2.2"/>
+  <rect x="196" y="72" width="8" height="12" rx="2" fill="#7A1226"/>
+  <!-- Kangaroo Pockets -->
+  <path d="M144 176 H192 V222 H142 Z" fill="#EFE8E1" stroke="#5A4F48" stroke-width="1.6"/>
+  <path d="M208 176 H256 L258 222 H208 Z" fill="#EFE8E1" stroke="#5A4F48" stroke-width="1.6"/>
+  <!-- Hem Rib -->
+  <rect x="138" y="226" width="124" height="16" rx="2" fill="#E3DAD2" stroke="#5A4F48" stroke-width="2"/>
+</svg>

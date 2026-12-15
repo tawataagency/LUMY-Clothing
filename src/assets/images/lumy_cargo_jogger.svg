@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" fill="#F5F2F0"/>
+  <ellipse cx="200" cy="264" rx="92" ry="12" fill="#E3DCD7"/>
+  <!-- Waistband -->
+  <path d="M142 42 H258 L262 66 H138 Z" fill="#4B4642" stroke="#2F2B28" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M142 50 H258 M141 58 H259" stroke="#6B645F" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <!-- Drawstring -->
+  <path d="M194 54 C190 76 184 86 186 96" stroke="#D9D0C7" stroke-width="3" stroke-linecap="round"/>
+  <path d="M206 54 C210 76 216 86 214 96" stroke="#D9D0C7" stroke-width="3" stroke-linecap="round"/>
+  <!-- Left & Right Legs -->
+  <path d="M138 66 L124 236 L168 238 L195 124 L205 124 L232 238 L276 236 L262 66 Z" fill="#5A534E" stroke="#2F2B28" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Center Seam & Rise -->
+  <path d="M200 66 V122" stroke="#3E3936" stroke-width="2"/>
+  <path d="M196 122 C198 128 202 128 204 122" stroke="#3E3936" stroke-width="2"/>
+  <!-- Cargo Pockets -->
+  <rect x="128" y="132" width="26" height="38" rx="4" fill="#4E4843" stroke="#2F2B28" stroke-width="1.8"/>
+  <path d="M128 142 H154" stroke="#2F2B28" stroke-width="1.8"/>
+  <rect x="246" y="132" width="26" height="38" rx="4" fill="#4E4843" stroke="#2F2B28" stroke-width="1.8"/>
+  <path d="M246 142 H272" stroke="#2F2B28" stroke-width="1.8"/>
+  <!-- Ribbed Cuffs -->
+  <path d="M126 236 H166 L164 252 H128 Z" fill="#46403C" stroke="#2F2B28" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M234 236 H274 L272 252 H236 Z" fill="#46403C" stroke="#2F2B28" stroke-width="2" stroke-linejoin="round"/>
+</svg>

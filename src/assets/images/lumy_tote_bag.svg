@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" fill="#F5F2F1"/>
+  <ellipse cx="200" cy="262" rx="102" ry="12" fill="#E5DDDA"/>
+  <!-- Handles -->
+  <path d="M152 104 C152 50 248 50 248 104" stroke="#6B1022" stroke-width="9" stroke-linecap="round"/>
+  <path d="M152 104 C152 50 248 50 248 104" stroke="#8E2236" stroke-width="3" stroke-linecap="round"/>
+  <!-- Bag Body -->
+  <path d="M104 104 H296 L282 246 H118 Z" fill="#EFE8E0" stroke="#4E423B" stroke-width="2.4" stroke-linejoin="round"/>
+  <!-- Burgundy Leather Trim Base -->
+  <path d="M114 206 H286 L282 246 H118 Z" fill="#6B1022" stroke="#450814" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Top Band -->
+  <rect x="104" y="104" width="192" height="16" fill="#E3D9CE" stroke="#4E423B" stroke-width="2"/>
+  <!-- Minimalist Front Pocket & Tag -->
+  <rect x="166" y="138" width="68" height="42" rx="4" fill="#F7F3EE" stroke="#6B1022" stroke-width="1.8"/>
+  <rect x="182" y="152" width="36" height="14" rx="2" fill="#6B1022"/>
+  <circle cx="200" cy="128" r="3" fill="#B5935B"/>
+</svg>

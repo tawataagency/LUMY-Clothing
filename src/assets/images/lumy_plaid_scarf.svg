@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" fill="#F6F2F2"/>
+  <ellipse cx="200" cy="256" rx="112" ry="12" fill="#E6DFDF"/>
+  <!-- Draped Scarf Base -->
+  <path d="M108 82 C136 52 248 48 278 88 C298 114 288 188 264 216 L132 228 C102 190 88 112 108 82 Z" fill="#F1E9E2" stroke="#5A2832" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Plaid Stripes -->
+  <path d="M126 70 L146 226 M168 58 L188 222 M214 58 L230 218 M254 74 L264 214" stroke="#7A1226" stroke-width="7" stroke-opacity="0.22"/>
+  <path d="M104 114 H284 M102 154 H282 M116 192 H272" stroke="#7A1226" stroke-width="6" stroke-opacity="0.22"/>
+  <path d="M148 64 L168 224 M236 64 L248 216" stroke="#3F2D27" stroke-width="2" stroke-opacity="0.3"/>
+  <!-- Folded Front Drape -->
+  <path d="M150 96 C192 84 246 98 262 140 C272 168 254 202 222 214 L148 220 C122 186 124 114 150 96 Z" fill="#7A1226" stroke="#4D0A16" stroke-width="2.2"/>
+  <path d="M152 134 H258 M146 172 H254 M192 94 V216" stroke="#F4EAE4" stroke-width="3" stroke-opacity="0.45"/>
+  <!-- Fringe Tassels -->
+  <path d="M138 228 L134 250 M152 226 L148 250 M166 225 L164 248 M180 223 L178 248 M194 222 L194 247 M208 221 L208 246 M222 220 L224 245 M236 218 L238 244 M250 217 L254 242" stroke="#5A2832" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
